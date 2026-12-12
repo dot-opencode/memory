@@ -1,7 +1,7 @@
 # Format: "version <semver>" then one "sha256 <target> <hex>" line per target (sha256 of memory-<target>.tar.gz).
 # Rewritten by .github/workflows/release.yml on each release tag.
-version 0.2.2
-sha256 aarch64-apple-darwin 25a40676c69429d3cc5b444b57bc66efc707d74d91f55fd7a13e56b7ca8f0a7c
-sha256 x86_64-apple-darwin f0fc3dda9fe9e0a60fd88c7e06115e754875092db086279346c8b5729c9bcf3e
-sha256 x86_64-unknown-linux-musl fe0c197d6eddb5c931e3a4dc268f15cccfa5021d9e4a1e74c349a0b22017cc6e
-sha256 aarch64-unknown-linux-musl 162d66480df137382d28ca0c4b8a47ed7eb148f8ed5c5095bba3bb41142c0b9a
+version 0.2.3
+sha256 aarch64-apple-darwin e4090c45f6d8e72e39df25cc02084f81a6763ffa7f7bb6bb7d1ba394c8774660
+sha256 x86_64-apple-darwin 2baaef85a1aef44ab3f8c6a13dce63d1b766640a83e10be99d0a39c3d9b75d11
+sha256 x86_64-unknown-linux-musl 9a7cf6e5dcc58aaeea8f3a457dd3801c976ac5cf12435353d158fd19d800757c
+sha256 aarch64-unknown-linux-musl 82f88a42e4f475de15d299b7e9080a9e91b811293ff8b52074921ccc62e61e23
