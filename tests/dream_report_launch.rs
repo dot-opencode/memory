@@ -810,7 +810,7 @@ fn dream_print_config_allows_selected_plugins_after_deny() {
     ] {
         rules = rules
             .split_once(&format!(
-                r#""resource": "plugin:*{name}*", "effect": "allow""#
+                r#""resource": "plugin:{name}", "effect": "allow""#
             ))
             .unwrap()
             .1;

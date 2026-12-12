@@ -78,13 +78,14 @@ test("official policy schema, optional-line contracts and JSON validity", () => 
   assert.throws(() => validate(broken));
 });
 
-test("plugin allow rules override only matching plugins, not MCP", () => {
-  const c = expand(false, PROJECTS, ["opencode-proxy-provider"]);
+test("plugin allow rules match the exact plugin spec, not MCP", () => {
+  const c = expand(false, PROJECTS, ["github:dot-opencode/opencode-proxy-provider#release"]);
   validate(c);
   const allowed = resource => decide(c.policies, "integration.use", resource);
   assert.ok(allowed("plugin:github:dot-opencode/opencode-proxy-provider#release"));
+  assert.ok(!allowed("plugin:github:dot-opencode/opencode-proxy-provider"));
   assert.ok(!allowed("plugin:unrelated"));
-  assert.ok(!allowed("mcp:opencode-proxy-provider"));
+  assert.ok(!allowed("mcp:github:dot-opencode/opencode-proxy-provider#release"));
 });
 
 test("case-sensitive matcher; no legacy rtk or unrestricted git rules", () => {

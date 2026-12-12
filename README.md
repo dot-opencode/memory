@@ -142,9 +142,10 @@ shared details and identify facts to remove.
   model. The consolidation is judgment work, so a strong model is worth it: in
   testing, a small model read 35 of 500 facts and changed only descriptions.
   If the model needs a provider plugin, use `--allow-plugin <name>` (repeatable),
-  for example `--allow-plugin opencode-proxy-provider`. The flag adds to the
-  comma-separated names in `AGENT_MEMORY_DREAM_PLUGINS`. Names match substrings
-  of the configured plugin spec.
+  for example `--allow-plugin github:dot-opencode/opencode-proxy-provider#release`.
+  The flag adds to the comma-separated names in `AGENT_MEMORY_DREAM_PLUGINS`.
+  Each name must be the exact plugin spec from `opencode.json`: OpenCode does not
+  match wildcards against Git or URL plugins.
 - The local `memory-dream` skill works interactively on the current project's
   memory. Unlike the unattended CLI run, it may delete or move facts after
   asking for approval.
