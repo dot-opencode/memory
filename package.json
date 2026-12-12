@@ -1,7 +1,7 @@
 {
   "name": "agent-memory",
   "private": true,
-  "version": "0.2.2",
+  "version": "0.2.3",
   "type": "module",
   "exports": {
     ".": "./skills/agent-memory/opencode/agent-memory.js"
